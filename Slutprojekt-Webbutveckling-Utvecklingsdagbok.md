@@ -28,4 +28,4 @@ Det domskript som ska användes ska vara för en meny som åker ut från sidan a
 # 4. Bildbehandling
 Följande krävs:
 
-* Bilderna på sidan ska var bilder på smycken som ska vara redigerade så att smyckena ska se så bra ut som möjligt, möjligen redigerad logotyp.
+* Bilderna på sidan ska var bilder på smycken som ska vara redigerade så att smyckena ska se så bra ut som möjligt, möjligen redigerad logotyp. Bilderna på förstasidan ska vara mergade eftersom det ska vara ett urval av smycken och möjligen "bundles".
