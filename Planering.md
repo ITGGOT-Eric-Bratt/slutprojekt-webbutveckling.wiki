@@ -1,10 +1,14 @@
 Welcome to the slutprojekt-webbutveckling wiki!
 
 # 1. Idebeskrivning
-Följande krävs:
 
-* En översiktlig beskrivning (2-3 meningar) som beskriver webbplatsen.
-* En lista som beskriver vilka sidtyper (minst 3) som finns på siten. T.ex startsida, nyhetsflöde och bildgalleri
+* Hemsidan ska innehålla olika smyckestyper och "försäljning" av smycken då den ska erbjuda en variation av smycken. Sidan för datorer ska även innehålla en sidmeny med alternativ på vad man kan göra på sidan. Mobilsidan ska ha mindre menyer som är lättare för mobiler.
+* Startsida med alla olika sorter av smycken på sidan i prisordninge (ett urval av smycken som ska locka)
+De tre undersidorna
+* Sida för halsband
+* Sida för örhängen
+* Sida för ringar
+
 # 2. Skisser
 Följande krävs:
 
