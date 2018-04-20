@@ -13,11 +13,9 @@ De tre undersidorna
 Följande krävs:
 
 * För dator
-https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc/20180420_130149.jpg
-https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc/20180420_130152.jpg
+https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc/layoutdator%20(1).jpg
 * För mobil
-https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc/20180420_130159.jpg
-https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc/20180420_130200.jpg
+https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc/layoutmobil1.jpg
 * De olika sidtyperna uppvisar olika layouter.
 * Skisserna visar gridsystem (och eventuella "komponenter" som finns inne i gridsystemet (exempelvis en header som täcker flera columns, men i sig består av en logo och en menyknapp)).
 * Skisser visar både mobil- och desktoputseende för åtminstone en av sidtyperna.
