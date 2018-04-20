@@ -26,9 +26,8 @@ https://github.com/ITGGOT-Eric-Bratt/slutprojekt-webbutveckling/blob/master/misc
 Följande krävs:
 
 * En beskrivning av hur man kommer använda domskript på sidan.
-Ett "lite mer avancerat" domskript innebär t.ex en toggle-funktion, och att man i övergångarna använder CSS-transitions.
-
+Det domskript som ska användes ska vara för en meny som åker ut från sidan av hemsidan när den syns på dator och en drop down meny för mobiler.
 # 4. Bildbehandling
 Följande krävs:
 
-* En beskrivning av hur man på sidan kommer redigera fotografiska bilder för att uppnå önskad betygsnivå.
+* Bilderna på sidan ska var bilder på smycken som ska vara redigerade så att smyckena ska se så bra ut som möjligt, möjligen redigerad logotyp.
