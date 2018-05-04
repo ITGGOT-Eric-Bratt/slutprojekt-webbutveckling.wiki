@@ -7,6 +7,8 @@ Welcome to the slutprojekt-webbutveckling wiki!
 * lärt mig skriva en idebeskrivning
 ## Vad ska du göra nästa gång?
 * påbörja sidan i kod
+
+
 #2018-05-04
 ## Vad har jag gjort idag?
 * Påbörjat utvecklingen av slutprojektet 
