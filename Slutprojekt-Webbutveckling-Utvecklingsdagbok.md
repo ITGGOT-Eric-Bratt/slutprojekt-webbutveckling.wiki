@@ -16,3 +16,12 @@ Welcome to the slutprojekt-webbutveckling wiki!
 * Det var svårt att komma in i html och css igen men jag börjar komma in i det
 ## Vad ska du göra nästa gång?
 * Fortsätta utveckla hemsidan och anpassa den till mobil och dator
+
+#2018-05-25
+## Vad har jag gjort idag?
+* Färdigställt större delen av sidan
+## Vad har jag lärt mig/vad var svårt
+* I princip allt gick åt helvete ett flertal gånger så skulle säga det, dock var java/domscript det svåraste för det ville inte riktigt göra som jag ville
+## Vad ska du göra nästa gång?
+* Färdigställa de photoshoppade bilderna
+
