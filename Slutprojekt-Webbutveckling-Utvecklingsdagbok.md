@@ -25,3 +25,10 @@ Welcome to the slutprojekt-webbutveckling wiki!
 ## Vad ska du göra nästa gång?
 * Färdigställa de photoshoppade bilderna
 
+#2018-05-25
+## Vad har jag gjort idag?
+* Färdigställt photoshoppen
+## Vad har jag lärt mig/vad var svårt
+* Inte mycket photoshoppade en bild
+## Vad ska du göra nästa gång?
+* inget är färdig med projektet
